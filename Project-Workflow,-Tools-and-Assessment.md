@@ -1,11 +1,11 @@
-# 2. Project implementation and assessment
+# Project implementation and assessment
 
 This project brings together skills you have developed in earlier courses,
 including programming, computer networks, data communications, databases,
 and agile project work. You will apply these skills to build, deploy,
 and maintain a working system as a team.
 
-## 2.1 Version control and DevOps
+## 1.1 Version control and DevOps
 
 **GitHub is recommended** for hosting your Git repository and collaborating
 on code. Use version control throughout the project so that your team can
@@ -14,7 +14,7 @@ review changes, track decisions, and see how the application developed.
 Keep the configuration and instructions needed to deploy your application
 to the three Proxmox containers up to date.
 
-## 2.2 Agile project management
+## 1.2 Agile project management
 
 Use an **agile approach**, such as a Scrum-inspired workflow or Kanban.
 Maintain a shared **backlog** of planned work and track individual **tasks**
@@ -29,7 +29,7 @@ and kept up to date.
 **The instructor will review your backlog and task records as part
 of the assessment.**
 
-## 2.3 Documentation
+## 1.3 Documentation
 
 Keep your documentation up to date as the project develops. Describe
 the application layers, what runs in each container, how the components
@@ -41,7 +41,7 @@ expected inputs, and example responses.
 
 Further documentation instructions will be published in Moodle.
 
-## 2.4 Assessment and individual interviews
+## 1.4 Assessment and individual interviews
 
 Assessment will consider the **functionality of the application**,
 how clearly responsibilities are divided across the **application layers**
@@ -57,7 +57,7 @@ the main decisions.
 
 **“I was not responsible for that part” is insufficient as an answer.**
 
-## 2.5 Use of AI
+## 1.5 Use of AI
 
 You may use AI tools during the project. Your team is responsible
 for the submitted code and design decisions.
