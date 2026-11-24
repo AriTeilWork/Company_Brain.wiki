@@ -1,14 +1,64 @@
-<html>
-<body>
-<!--StartFragment--><header id="page-header" class="header-maxwidth d-print-none" style="box-sizing: border-box; max-width: 100%; margin: 0px auto; padding-left: 15px; padding-right: 15px; color: rgb(29, 33, 37); font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, &quot;Noto Sans&quot;, &quot;Liberation Sans&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="w-100" style="box-sizing: border-box; width: 1986.29px;"><div class="d-flex align-items-center" style="box-sizing: border-box; display: flex !important; align-items: center !important;"><div class="me-auto d-flex flex-column" style="box-sizing: border-box; display: flex !important; flex-direction: column !important; margin-right: auto !important;"><div style="box-sizing: border-box;"><div class="page-context-header d-flex flex-wrap align-items-center mb-2" style="box-sizing: border-box; display: flex !important; flex-wrap: wrap !important; align-items: center !important; margin-bottom: 0.5rem !important; overflow: hidden; padding: 0.25rem 0px;"><div class="page-header-image" style="box-sizing: border-box;"><div class="content activityiconcontainer icon-size-6 modicon_page" style="box-sizing: border-box; display: inline-flex; justify-content: center; align-items: center; border-radius: 4px;"><img class="icon activityicon " aria-hidden="true" src="https://portal.vamk.fi/theme/image.php/boost/page/1794573867/monologo?filtericon=1" alt="" style="box-sizing: content-box; vertical-align: middle; max-width: 40px; max-height: 32px; margin: 0px; padding: 0px; height: 32px; width: 40px; font-size: 32px; filter: url(&quot;data:image/svg+xml;utf8,&lt;svg xmlns=\&quot;http://www.w3.org/2000/svg\&quot;&gt;&lt;filter id=\&quot;recolor\&quot; color-interpolation-filters=\&quot;sRGB\&quot;&gt;&lt;feColorMatrix type=\&quot;matrix\&quot; values=\&quot;0 0 0 0 0 0 0 0 0 0.6 0 0 0 0 0.6784313725 0 0 0 1 0 \&quot;/&gt;&lt;/filter&gt;&lt;/svg&gt;#recolor&quot;);"></div></div><div class="page-header-headings" style="box-sizing: border-box; word-break: normal; overflow-wrap: anywhere; white-space: normal;"><h1 class="h2 mb-0" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px !important; font-weight: 700; line-height: 1.2; color: rgb(29, 33, 37); font-size: 1.875rem;">1. Spesifications</h1></div></div></div><div style="box-sizing: border-box;"></div></div><div class="header-actions-container ms-auto" data-region="header-actions-container" style="box-sizing: border-box; margin-left: auto !important;"></div></div></div></header><div id="page-content" class="pb-3 d-print-block" style="box-sizing: border-box; padding-bottom: 1rem !important; flex: 1 0 auto; color: rgb(29, 33, 37); font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, &quot;Noto Sans&quot;, &quot;Liberation Sans&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div id="region-main-box" style="box-sizing: border-box;"><div id="region-main" style="box-sizing: border-box; overflow-y: visible; background-color: rgb(255, 255, 255);"><span class="notifications" id="user-notifications" style="box-sizing: border-box; display: block; overflow: hidden;"></span><span id="maincontent" style="box-sizing: border-box; display: block; height: 1px; overflow: clip;"></span><div class="activity-header" data-for="page-activity-header" style="box-sizing: border-box; background-color: rgb(248, 249, 250); margin-bottom: 1rem; padding-left: 1rem; padding-right: 1rem; border-radius: 0.5rem; margin-left: 15px; margin-right: 15px;"><span class="visually-hidden" style="box-sizing: border-box; width: 1px !important; height: 1px !important; padding: 0px !important; margin: -1px !important; overflow: hidden !important; clip: rect(0px, 0px, 0px, 0px) !important; white-space: nowrap !important; border: 0px !important; position: absolute !important;">Completion requirements</span><div data-region="activity-information" data-activityname="1. Spesifications" class="activity-information" style="box-sizing: border-box;"></div></div><div role="main" style="box-sizing: border-box; padding-left: 15px; padding-right: 15px;"><div class="box py-3 generalbox center clearfix" style="box-sizing: border-box; padding-top: 1rem !important; padding-bottom: 1rem !important;"><div class="no-overflow" style="box-sizing: border-box; overflow: auto;"><h4 style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0.5rem; font-weight: 500; line-height: 1.2; color: rgb(29, 33, 37); font-size: 1.40625rem;"><strong style="box-sizing: border-box; font-weight: bolder;">1. Specifications</strong></h4><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;"></p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Build <strong style="box-sizing: border-box; font-weight: bolder;">Company Brain</strong>, an internal application for the support staff of <strong style="box-sizing: border-box; font-weight: bolder;">Ember Island IT Services</strong>. The application should help a support technician identify a customer and their laptop, check the customer’s support agreement, review previous tickets, and find the right support guide.</p><h5 style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0.5rem; font-weight: 500; line-height: 1.2; color: rgb(29, 33, 37); font-size: 1.17188rem;">1.1 Core functionality</h5><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">A support technician must be able to:</p><ul style="box-sizing: border-box; padding-left: 2rem; margin-top: 0px; margin-bottom: 1rem;"><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Find a customer by organisation name or customer ID.</p></li><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Find a laptop by its device ID and see which customer it belongs to.</p></li><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Open a customer record and view its laptops, support agreements, and support tickets.</p></li><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Open a laptop record and view any tickets linked to that laptop.</p></li><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Search support guides by keyword and open the current version of a guide. Display the guide as formatted content, including headings, lists, and links.</p></li></ul><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Use this scenario to check that your core features work together. A customer calls on a Friday evening because laptop <strong style="box-sizing: border-box; font-weight: bolder;">LT-1042</strong> will not start. The technician looks up the device, opens the customer’s support agreement to check whether it includes a loan laptop, and finds the guide that explains what to do outside regular support hours.</p><h5 style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0.5rem; font-weight: 500; line-height: 1.2; color: rgb(29, 33, 37); font-size: 1.17188rem;">1.2 Data and file formats</h5>
-Information | File format | Required information
--- | -- | --
-Customer records | CSV for sample data | Unique customer ID, organisation name, support contact email, and office or site.
-Laptop records | CSV for sample data | Unique device ID, customer ID, manufacturer, model, serial number, operating system, site, and device status.
-Support tickets | JSON for sample data | Unique ticket ID, customer ID, device ID where applicable, date opened, title, problem description, status, and resolution for resolved tickets.
-Support agreements | PDF | List each PDF under the appropriate customer. Store enough metadata to identify the agreement and its validity period, and let the technician open the PDF from the customer record.
-Support guides | Markdown (stored in a database, for example) | Each support guide must have a title and its content must be written in Markdown. Your team may store the Markdown content in a database or in .md files. Choose one place to maintain the current version of each guide.
+# 1. Specifications
 
-<p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;"></p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Each laptop, support agreement, and support ticket must be linked to a customer. A ticket may also be linked to a specific laptop. Some tickets, such as account or password issues, may have no device linked to them. Use consistent identifiers across the sample data so that related records can be found reliably.</p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">The CSV and JSON formats describe how the sample data is supplied. Your team decides how to import it and how the running application stores and retrieves it.</p><h5 style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0.5rem; font-weight: 500; line-height: 1.2; color: rgb(29, 33, 37); font-size: 1.17188rem;">1.3 Technology choices</h5><ul style="box-sizing: border-box; padding-left: 2rem; margin-top: 0px; margin-bottom: 1rem;"><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Build either a <strong style="box-sizing: border-box; font-weight: bolder;">desktop client</strong> or an <strong style="box-sizing: border-box; font-weight: bolder;">Android mobile client</strong>. If your team chooses the mobile option, develop it using <strong style="box-sizing: border-box; font-weight: bolder;">Android Studio</strong>.</p></li><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Deploy the server-side system across <strong style="box-sizing: border-box; font-weight: bolder;">three Proxmox LXC containers</strong>. Your team may use any suitable programming language or framework for the software you develop for the containers.</p></li><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Your team may choose the <strong style="box-sizing: border-box; font-weight: bolder;">database or other storage approach</strong>. Decide how to store records, PDFs, and Markdown content so that the application can retrieve them and maintain the links between them.</p></li><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem;">Your team decides how to organise the screens, implement search, and present related information. Make those decisions around the tasks a support technician needs to complete.</p></li></ul></div></div></div></div></div></div><!--EndFragment-->
-</body>
-</html>
+Build **Company Brain**, an internal application for the support staff of
+**Ember Island IT Services**. The application should help a support technician
+identify a customer and their laptop, check the customer’s support agreement,
+review previous tickets, and find the right support guide.
+
+## 1.1 Core functionality
+
+A support technician must be able to:
+
+- Find a customer by organisation name or customer ID.
+- Find a laptop by its device ID and see which customer it belongs to.
+- Open a customer record and view its laptops, support agreements, and
+  support tickets.
+- Open a laptop record and view any tickets linked to that laptop.
+- Search support guides by keyword and open the current version of a guide.
+  Display the guide as formatted content, including headings, lists,
+  and links.
+
+Use this scenario to check that your core features work together.
+
+A customer calls on a Friday evening because laptop **LT-1042** will not
+start. The technician looks up the device, opens the customer’s support
+agreement to check whether it includes a loan laptop, and finds the guide
+that explains what to do outside regular support hours.
+
+## 1.2 Data and file formats
+
+| Information | File format | Required information |
+| --- | --- | --- |
+| Customer records | CSV for sample data | Unique customer ID, organisation name, support contact email, and office or site. |
+| Laptop records | CSV for sample data | Unique device ID, customer ID, manufacturer, model, serial number, operating system, site, and device status. |
+| Support tickets | JSON for sample data | Unique ticket ID, customer ID, device ID where applicable, date opened, title, problem description, status, and resolution for resolved tickets. |
+| Support agreements | PDF | List each PDF under the appropriate customer. Store enough metadata to identify the agreement and its validity period, and let the technician open the PDF from the customer record. |
+| Support guides | Markdown (stored in a database, for example) | Each support guide must have a title and its content must be written in Markdown. Your team may store the Markdown content in a database or in `.md` files. Choose one place to maintain the current version of each guide. |
+
+Each laptop, support agreement, and support ticket must be linked to a
+customer. A ticket may also be linked to a specific laptop. Some tickets,
+such as account or password issues, may have no device linked to them.
+Use consistent identifiers across the sample data so that related records
+can be found reliably.
+
+The CSV and JSON formats describe how the sample data is supplied.
+Your team decides how to import it and how the running application stores
+and retrieves it.
+
+## 1.3 Technology choices
+
+- Build either a **desktop client** or an **Android mobile client**.
+  If your team chooses the mobile option, develop it using
+  **Android Studio**.
+
+- Deploy the server-side system across **three Proxmox LXC containers**.
+  Your team may use any suitable programming language or framework for
+  the software you develop for the containers.
+
+- Your team may choose the **database or other storage approach**.
+  Decide how to store records, PDFs, and Markdown content so that the
+  application can retrieve them and maintain the links between them.
+
+- Your team decides how to organise the screens, implement search,
+  and present related information. Make those decisions around the
+  tasks a support technician needs to complete.
