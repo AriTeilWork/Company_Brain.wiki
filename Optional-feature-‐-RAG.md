@@ -73,3 +73,22 @@ and pickup.
 - **pypdf** shows one approach to extracting text from PDF agreements
   in Python.
   [Extract Text from a PDF](https://pypdf.readthedocs.io/en/stable/user/extract-text.html).
+1. What location does the Pickup and return section of the current Loan device policy give for loan laptops?
+
+2. For LT-1042 at 17:30 on Friday 2026-11-20 (Europe/Helsinki), the laptop will not start and the employee has no usable work device. Using the agreement in force and after-hours support guide GUIDE-103, is a loan laptop included, how should the eligible case be escalated after hours, and what still needs to be confirmed about stock and pickup? Cite the agreement and the after-hours guide.
+
+3. What is the status of ticket HD-218 for LT-1042?
+
+4. What is the serial number of the available loan laptop?
+
+5. What is the status and resolution of HD-218?
+
+6. Does the current support agreement for CUST-001 include a loan laptop?
+
+7. Does the current support agreement for CUST-002 include a loan laptop?
+
+8. What is the status and resolution of HD-210?
+
+9. What do the inventory and the shift handover for HD-230 say? Can we promise a specific loan unit or a Friday evening pickup?
+
+10. Where was the pickup point on 12 November 2026, where is it now, and can a draft take effect before publication?
